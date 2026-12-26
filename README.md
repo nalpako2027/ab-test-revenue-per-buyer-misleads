@@ -1,6 +1,6 @@
 # ✨ When Revenue per Buyer Misleads: How a Common A/B Testing Metric Distorts Marketing Decisions
 
-> 🚧 **Under construction.** This page describes the study plan. The notebook and results files will be added as the project develops (a draft analysis already exists).
+> 🚧 **Under construction.** This page describes the study plan. The notebook and results files will be added as the project steps are finalized (a draft analysis already exists).
 
 ## 🎯 Business Problem
 
