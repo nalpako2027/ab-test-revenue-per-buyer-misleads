@@ -6,7 +6,7 @@
 
 A retailer tested two email campaigns, one featuring men's merchandise and one featuring women's merchandise, against sending no email. Management needs to know whether the emails increase revenue and which campaign performs better.
 
-A marketing analyst compares **revenue per buyer** across the groups, finds no significant difference, and recommends ending the campaigns. This metric has a hidden problem. The email can change *who becomes a buyer*, so comparing only buyers can bias the result even in a randomized experiment (Montgomery et al., 2018).
+A marketing analyst compares **revenue per buyer** across the groups, finds no significant difference, and recommends ending the campaigns. This metric has a hidden problem. The email can change *who becomes a buyer*, so comparing only buyers can bias the result even in a randomized experiment (Montgomery et al., 2018). However, it should be noted that not all filtering is harmful. Keeping only users who were exposed to the change can reduce noise (Kohavi et al., 2009), as long as the treatment does not affect who is kept. Keeping only buyers does not meet this condition.
 
 **Research question:** Is revenue per buyer a valid measure of the emails' causal effect on revenue?
 
@@ -57,7 +57,12 @@ Hillstrom, K. (2008, March 20). *The MineThatData e-mail analytics and data mini
 
 Holm, S. (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics, 6*(2), 65-70.
 
-Kohavi, R., Deng, A., Longbotham, R., & Xu, Y. (2014). Seven rules of thumb for web site experimenters. In *Proceedings of the 20th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining* (pp. 1857-1866). https://doi.org/10.1145/2623330.2623341
+
+
+Kohavi, R., Deng, A., Longbotham, R., & Xu, Y. (2014). Seven rules of thumb for web site experimenters. In *Proceedings of the 20th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining* (pp. 1857-1866). https://doi.org/10.1145/2623330.2623341  
+
+Kohavi, R., Longbotham, R., Sommerfield, D., & Henne, R. M. (2009). Controlled experiments on the web: Survey and practical guide. *Data Mining and Knowledge Discovery, 18*(1), 140-181. https://doi.org/10.1007/s10618-008-0114-1
+
 
 Lee, D. S. (2009). Training, wages, and sample selection: Estimating sharp bounds on treatment effects. *The Review of Economic Studies, 76*(3), 1071-1102. https://doi.org/10.1111/j.1467-937X.2009.00536.x
 
